@@ -7,11 +7,9 @@ const peopleData = [
     { lastName: 'Dan', firstName: 'Zihao', role: 'Ph.D. Student', education: 'M.S. from ZJU', status: '2025 Fall - ', photo: 'images/people/optimized/zihao-dan.webp', website: '#' },
     { lastName: 'Ding', firstName: 'Junhui', role: 'MPhil Student', education: 'Undergrad from THU, Interned at HKU from 2025 Summer', status: '2026 Fall - ', photo: 'images/people/optimized/junhui-ding.webp' },
     { lastName: 'Gan', firstName: 'Minghao', role: 'Ph.D. Student', education: 'Undergrad from SYSU, Interned at HKU from 2026 Spring', status: '2027 Fall - ', advising: '(Co-advised with Prof. Chuan Wu)', photo: 'images/people/optimized/minghao-gan.webp', website: 'https://ganminghao.github.io/' },
-    { lastName: 'Guo', firstName: 'Zhaochen', role: 'Intern', education: 'Undergrad from UESTC', status: '2025 Summer - ', photo: 'images/people/optimized/zhaochen-guo.webp' },
     { lastName: 'Hu', firstName: 'Di', role: 'MPhil Student', education: 'B.S. from WHU', status: '2027 Fall - ', photo: 'images/people/optimized/di-hu.webp' },
     { lastName: 'Lam', firstName: 'Tik Sang', role: 'Intern', education: 'Undergrad from HKU', status: '2026 Fall - ', photo: 'images/people/optimized/tik-sang-lam.webp' },
     { lastName: 'Li', firstName: 'Ronghua', role: 'Postdoc Scholar', education: 'Ph.D. from PolyU', status: '2026 Fall - ', photo: 'images/people/optimized/ronghua-li.webp' },
-    { lastName: 'Lian', firstName: 'Jinzhao', role: 'Intern', education: 'B.S. from RUC', status: '2026 Spring - ', photo: 'images/people/optimized/jinzhao-lian.webp' },
     { lastName: 'Liu', firstName: 'Chanyuan', role: 'Intern', education: 'M.S. from NEU', status: '2026 Winter - ', photo: 'images/people/optimized/chanyuan-liu.webp' },
     { lastName: 'Liu', firstName: 'Chengeng', role: 'Intern', education: 'M.S. from BU', status: '2026 Spring - ', photo: 'images/people/optimized/chengeng-liu.webp' },
     { lastName: 'Luo', firstName: 'Zhifan', role: 'Ph.D. Student', education: 'M.S. from ZJU', status: '2026 Summer - ', photo: 'images/people/optimized/zhifan-luo.webp', website: 'https://sio-2.github.io/' },
@@ -23,6 +21,8 @@ const peopleData = [
 ].sort((a, b) => a.lastName.localeCompare(b.lastName));
 
 const alumniData = [
+    { lastName: 'Guo', firstName: 'Zhaochen', role: 'Intern', education: 'Undergrad from UESTC', status: '2025 Summer - 2026 Summer', photo: 'images/people/optimized/zhaochen-guo.webp' },
+    { lastName: 'Lian', firstName: 'Jinzhao', role: 'Intern', education: 'Undergrad from RUC', status: '2026 Spring - 2026 Summer', photo: 'images/people/optimized/jinzhao-lian.webp' },
     { lastName: 'Qiu', firstName: 'Mingxi', role: 'Intern', education: 'M.S. from THU', status: '2025 Fall - 2026 Spring', next: '-> Ph.D. Student at VT CS', photo: 'images/people/optimized/mingxi-qiu.webp' },
     { lastName: 'Wang', firstName: 'Doris', aliases: ['Yining Wang'], role: 'Intern', education: 'M.S. from UToronto', status: '2025 Summer - 2026 Spring', next: '-> Ph.D. Student at NYU CS', photo: 'images/people/placeholders/doris-wang.svg' },
     { lastName: 'Yuan', firstName: 'Ziwen', role: 'Intern', education: 'M.S. from CMU', status: '2025 Fall - 2026 Spring', next: '-> Ph.D. Student at PSU CS', photo: 'images/people/placeholders/ziwen-yuan.svg' },
