@@ -154,7 +154,7 @@ const publicationsData = [
         id: 'dimo-vad',
         title: 'DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection',
         authors: 'Hangcheng Cao, Pengwei Wang, Guowen Xu, Ziyang He, Xinyuan Qian, Chaoshun Zuo, Haonan An, Shinan Liu, Hongwei Li',
-        venue: 'Accepted at AAAI 2027',
+        venue: 'AAAI 2027',
         links: {}
     },
     {
