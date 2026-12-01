@@ -148,6 +148,16 @@ const publicationsData = [
     // ========================= Conference ============================
     // =================================================================
     {
+        year: 2027,
+        type: 'Conference',
+        area: ['ml-for-systems', 'cps'],
+        id: 'dimo-vad',
+        title: 'DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection',
+        authors: 'Hangcheng Cao, Pengwei Wang, Guowen Xu, Ziyang He, Xinyuan Qian, Chaoshun Zuo, Haonan An, Shinan Liu, Hongwei Li',
+        venue: 'Accepted at AAAI 2027',
+        links: {}
+    },
+    {
         year: 2026,
         type: 'Conference',
         area: ['ml-for-systems','security'],

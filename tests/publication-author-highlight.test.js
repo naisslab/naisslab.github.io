@@ -206,6 +206,13 @@ function assertPreprintPreview(html, papers) {
 
 assertPreprintPreview(publicationsHtml, publicationsData);
 
+const dimoVadHtml = publicationsHtml.match(/<article id="publication-dimo-vad"[\s\S]*?<\/article>/)?.[0];
+assert.ok(dimoVadHtml, 'Expected the DiMo-VAD publication entry');
+assert.match(dimoVadHtml, /Accepted at AAAI 2027/);
+assert.match(dimoVadHtml, /publication-author-lab-member[^>]*>Hangcheng Cao<\/strong>/);
+assert.match(dimoVadHtml, /publication-author-lab-member[^>]*>Shinan Liu<\/strong>/);
+
+
 assert(
     newsHtml.startsWith(`
                         <article class="news-item">
