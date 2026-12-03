@@ -19,7 +19,7 @@ const publicationsData = [
         id: 'synthetic-network-data-augmentation',
         title: 'A Systematization of Synthetic Network Data Augmentation',
         authors: 'Zerui Chen, Xinchen Zhang, Fenghao Dong, Yucheng Yin, Vyas Sekar, Shinan Liu',
-        venue: 'arXiv',
+        venue: 'In Submission',
         links: {
             arxiv: 'https://arxiv.org/abs/2612.03911',
             pdf: 'https://arxiv.org/pdf/2612.03911'
