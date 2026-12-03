@@ -16,6 +16,19 @@ const publicationsData = [
         year: 2026,
         type: 'Preprint',
         area: ['ml-for-systems'],
+        id: 'synthetic-network-data-augmentation',
+        title: 'A Systematization of Synthetic Network Data Augmentation',
+        authors: 'Zerui Chen, Xinchen Zhang, Fenghao Dong, Yucheng Yin, Vyas Sekar, Shinan Liu',
+        venue: 'arXiv',
+        links: {
+            arxiv: 'https://arxiv.org/abs/2612.03911',
+            pdf: 'https://arxiv.org/pdf/2612.03911'
+        }
+    },
+    {
+        year: 2026,
+        type: 'Preprint',
+        area: ['ml-for-systems'],
         id: 'tracecodec',
         title: 'TraceCodec: A Compiler-Backed Neural Codec for Stateful Multi-Flow Network Traffic Traces',
         authors: 'Junhui Ding, Xinchen Zhang, Xiaohui Xie, Shinan Liu',

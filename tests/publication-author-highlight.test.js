@@ -184,11 +184,11 @@ assert.match(publicationsHtml, /href="https:\/\/github.com\/VanTranHong\/IMC-26-
     'Existing single-repository Code links should still render');
 
 function assertPreprintPreview(html, papers) {
-    const previewCount = 4;
+    const previewCount = 5;
     const preprints = papers.filter(pub => pub.type === 'Preprint');
     const disclosure = html.match(/<details class="preprints-more">([\s\S]*?)<\/details>/);
     if (preprints.length <= previewCount) {
-        assert(!disclosure, 'Four or fewer preprints should not have an expand control');
+        assert(!disclosure, 'Five or fewer preprints should not have an expand control');
         return;
     }
     assert(disclosure, 'Additional preprints should start in a closed disclosure');
@@ -242,10 +242,17 @@ assert(
 );
 assert.deepStrictEqual(
     [...publicationsHtml.matchAll(/<article id="publication-([^"]+)"[^>]*class="publication-item preprint">/g)]
-        .slice(0, 4).map(match => match[1]),
-    ['toolpulse', 'tracecodec', 'tabquerybench', 'routerweave'],
-    'Expected the four featured preprints in priority order'
+        .slice(0, 5).map(match => match[1]),
+    ['toolpulse', 'synthetic-network-data-augmentation', 'tracecodec', 'tabquerybench', 'routerweave'],
+    'Expected the five featured preprints in priority order'
 );
+const networksSokHtml = publicationsHtml.match(/<article id="publication-synthetic-network-data-augmentation"[\s\S]*?<\/article>/)?.[0];
+assert.ok(networksSokHtml, 'Expected the synthetic network data augmentation preprint');
+assert.match(networksSokHtml, /A Systematization of Synthetic Network Data Augmentation/);
+assert.ok(networksSokHtml.includes('href="https://arxiv.org/abs/2612.03911"'));
+assert.ok(networksSokHtml.includes('href="https://arxiv.org/pdf/2612.03911"'));
+assert.match(networksSokHtml, /publication-author-lab-member[^>]*>Zerui Chen<\/strong>/);
+
 assert.match(publicationsHtml, /href="https:\/\/github\.com\/naisslab\/routerweave"[^>]*>Code<\/a>/);
 assert(
     publicationsHtml.includes('href="https://arxiv.org/pdf/2607.03926"'),

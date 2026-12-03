@@ -256,7 +256,7 @@
 
     <script src="data/research.js?v=fdac0f4bbd92"></script>
     <script src="data/people.js?v=ea2bbc7a1919"></script>
-    <script src="data/publication.js?v=61a1a0b51adf"></script>
+    <script src="data/publication.js?v=1a6697c9746b"></script>
     <script src="assets/site.js?v=977bf25c1c2a" defer></script>
     <script src="assets/hero.js?v=5450d3f74634" defer></script>
     <script src="data/news.js?v=4fd663a201f4"></script>
@@ -453,6 +453,9 @@
                     const codeLinks = Array.isArray(pub.links.code)
                         ? pub.links.code
                         : (pub.links.code ? [{ label: 'Code', url: pub.links.code }] : []);
+                    const venue = pub.links.arxiv
+                        ? `<a href="${escapeHtml(pub.links.arxiv)}" class="publication-link" target="_blank" rel="noopener noreferrer">${escapeHtml(pub.venue)}</a>`
+                        : pub.venue;
                     const links = [
                         pub.links.website ? `<a href="${pub.links.website}" class="publication-link" target="_blank" rel="noopener noreferrer">Website</a>` : '',
                         ...codeLinks.map(link => `<a href="${escapeHtml(link.url)}" class="publication-link" target="_blank" rel="noopener noreferrer">${escapeHtml(link.label)}</a>`),
@@ -476,7 +479,7 @@
                             ${pub.award ? `<p class="publication-award">${pub.award}</p>` : ''}
                             <h4 class="publication-title">${pub.title}</h4>
                             <p class="publication-authors">${renderPublicationAuthors(pub.authors)}</p>
-                            <p class="publication-venue">${pub.venue}${links.join('')}</p>
+                            <p class="publication-venue">${venue}${links.join('')}</p>
                         </div>
                         ${pub.links.pdf ? `<a href="${pub.links.pdf}" class="publication-link pdf-action-link" target="_blank" rel="noopener noreferrer">PDF</a>` : ''}
                     </article>
@@ -485,7 +488,7 @@
 
                 const preprints = filteredPubs.filter(pub => pub.type === 'Preprint');
                 const published = filteredPubs.filter(pub => pub.type !== 'Preprint');
-                const previewCount = 4;
+                const previewCount = 5;
                 const remainingPreprints = preprints.slice(previewCount);
                 container.innerHTML = `<div class="list-panel pub-list">` +
                     preprints.slice(0, previewCount).map(renderPublication).join('') +
