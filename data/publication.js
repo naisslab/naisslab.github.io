@@ -21,7 +21,6 @@ const publicationsData = [
         authors: 'Zerui Chen, Xinchen Zhang, Fenghao Dong, Yucheng Yin, Vyas Sekar, Shinan Liu',
         venue: 'In Submission',
         links: {
-            arxiv: 'https://arxiv.org/abs/2612.03911',
             pdf: 'https://arxiv.org/pdf/2612.03911'
         }
     },

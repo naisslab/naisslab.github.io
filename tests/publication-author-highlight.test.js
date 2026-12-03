@@ -249,7 +249,8 @@ assert.deepStrictEqual(
 const networksSokHtml = publicationsHtml.match(/<article id="publication-synthetic-network-data-augmentation"[\s\S]*?<\/article>/)?.[0];
 assert.ok(networksSokHtml, 'Expected the synthetic network data augmentation preprint');
 assert.match(networksSokHtml, /A Systematization of Synthetic Network Data Augmentation/);
-assert.ok(networksSokHtml.includes('href="https://arxiv.org/abs/2612.03911"'));
+assert.ok(networksSokHtml.includes('<p class="publication-venue">In Submission</p>'));
+assert.ok(!networksSokHtml.includes('https://arxiv.org/abs/2612.03911'));
 assert.ok(networksSokHtml.includes('href="https://arxiv.org/pdf/2612.03911"'));
 assert.match(networksSokHtml, /publication-author-lab-member[^>]*>Zerui Chen<\/strong>/);
 
