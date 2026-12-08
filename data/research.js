@@ -54,6 +54,7 @@ const researchData = [
             {
                 title: 'Security and Privacy in Smart Homes and Mobile Systems',
                 featuredPublications: [
+                    { id: 'tick-tells', label: "[NDSS'27] Tick Tells" },
                     { id: 'wifinger', label: "[NDSS'26] WiFinger" },
                     { id: 'on-device-evidence', label: "[UbiComp'26] On-Device Evidence Gathering" },
                     { id: 'iot-data-minimization', label: "[VLDB'26] IoT Data Minimization" }
