@@ -162,6 +162,16 @@ const publicationsData = [
     {
         year: 2027,
         type: 'Conference',
+        area: ['security'],
+        id: 'tick-tells',
+        title: 'Tick Tells: Characterizing and Exploiting Timing Side Channels in Zero-Permission Mobile Sensor Stacks',
+        authors: 'Ziyu Shao, Pai Zheng, Shixuan He, Shinan Liu, Yan Long',
+        venue: 'NDSS 2027',
+        links: {}
+    },
+    {
+        year: 2027,
+        type: 'Conference',
         area: ['ml-for-systems', 'cps'],
         id: 'dimo-vad',
         title: 'DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection',
