@@ -167,7 +167,7 @@ const publicationsData = [
         title: 'Tick Tells: Characterizing and Exploiting Timing Side Channels in Zero-Permission Mobile Sensor Stacks',
         authors: 'Ziyu Shao, Pai Zheng, Shixuan He, Shinan Liu, Yan Long',
         venue: 'NDSS 2027',
-        links: {}
+        links: { website: 'https://ticktells.github.io/' }
     },
     {
         year: 2027,
