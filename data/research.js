@@ -8,6 +8,7 @@ const researchData = [
             {
                 title: 'Synthetic Data for Networked Systems',
                 featuredPublications: [
+                    { id: 'lumen', label: "[NSDI'27] Lumen" },
                     { id: 'netdiffusion', label: "[SIGMETRICS'24] NetDiffusion" },
                     { id: 'netssm', label: "[CoNEXT'26] NetSSM" },
                     { id: 'generative-active-adaptation', label: "[CoNEXT'26] Generative Active Adaptation" },
