@@ -162,6 +162,16 @@ const publicationsData = [
     {
         year: 2027,
         type: 'Conference',
+        area: ['ml-for-systems'],
+        id: 'lumen',
+        title: 'Lumen: Automated Switch Behavior Modeling',
+        authors: 'Daqian Ding, Zhixiong Niu, Ziqian Liu, Luca Jiang-Tao Yu, Ziyu Mao, Jingyu Wang, Shinan Liu, Yongqiang Xiong, Yiming Qiu',
+        venue: 'USENIX NSDI 2027',
+        links: {}
+    },
+    {
+        year: 2027,
+        type: 'Conference',
         area: ['security'],
         id: 'tick-tells',
         title: 'Tick Tells: Characterizing and Exploiting Timing Side Channels in Zero-Permission Mobile Sensor Stacks',
