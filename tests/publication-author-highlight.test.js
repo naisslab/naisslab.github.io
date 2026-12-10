@@ -243,7 +243,7 @@ assert(
 assert.deepStrictEqual(
     [...publicationsHtml.matchAll(/<article id="publication-([^"]+)"[^>]*class="publication-item preprint">/g)]
         .slice(0, 5).map(match => match[1]),
-    ['toolpulse', 'synthetic-network-data-augmentation', 'tracecodec', 'tabquerybench', 'routerweave'],
+    ['toolpulse', 'allotrope', 'synthetic-network-data-augmentation', 'tracecodec', 'tabquerybench'],
     'Expected the five featured preprints in priority order'
 );
 const networksSokHtml = publicationsHtml.match(/<article id="publication-synthetic-network-data-augmentation"[\s\S]*?<\/article>/)?.[0];
