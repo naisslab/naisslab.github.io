@@ -16,6 +16,16 @@ const publicationsData = [
         year: 2026,
         type: 'Preprint',
         area: ['ml-for-systems'],
+        id: 'allotrope',
+        title: 'Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope',
+        authors: 'Minghao Gan, He Sun, Yapeng Jiang, Chuan Wu, Shinan Liu',
+        venue: 'In Submission',
+        links: { pdf: 'https://arxiv.org/pdf/2612.14202' }
+    },
+    {
+        year: 2026,
+        type: 'Preprint',
+        area: ['ml-for-systems'],
         id: 'synthetic-network-data-augmentation',
         title: 'A Systematization of Synthetic Network Data Augmentation',
         authors: 'Zerui Chen, Xinchen Zhang, Fenghao Dong, Yucheng Yin, Vyas Sekar, Shinan Liu',
