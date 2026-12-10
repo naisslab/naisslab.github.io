@@ -1,6 +1,12 @@
 // data/news.js
 const newsData = [
     {
+        date: 'Dec 2026',
+        title: 'Dr. Liu is invited to join the ACM SIGCOMM 2027 program committee.',
+        content: 'Please consider submitting your papers to SIGCOMM 2027!',
+        url: ''
+    },
+    {
         date: 'Nov 2026',
         title: 'InferSSD, our open-source collaboration with WiCi and HKUST, surpasses 1,000 GitHub stars!',
         content: 'InferSSD uses SSD storage to run large mixture-of-experts models that exceed available RAM or GPU memory. Our postdoctoral researcher He Sun and Ph.D. student Zerui Chen have contributed to the project. Thanks to our collaborators and the open-source community!',
