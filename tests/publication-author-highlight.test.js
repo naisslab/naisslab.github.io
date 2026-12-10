@@ -216,8 +216,8 @@ assert.match(dimoVadHtml, /publication-author-lab-member[^>]*>Shinan Liu<\/stron
 assert(
     newsHtml.startsWith(`
                         <article class="news-item">
-                            <p class="news-date">Nov 2026</p>`),
-    'Expected the November announcement to appear first'
+                            <p class="news-date">Dec 2026</p>`),
+    'Expected the December announcement to appear first'
 );
 assert(
     newsHtml.includes('Our paper "GhostAccess: Attacking the GPU on the Multi-tenant Cloud via CPU LLC under Unified Memory" is accepted at IEEE/ACM MICRO 2026!'),
