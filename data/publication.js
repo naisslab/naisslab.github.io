@@ -366,6 +366,7 @@ const publicationsData = [
         venue: 'USENIX NSDI 2025',
         links: {
             pdf: 'https://www.usenix.org/system/files/nsdi25-wan-gerry.pdf',
+            code: 'https://github.com/stanford-esrg/cato',
             slides: 'https://www.usenix.org/system/files/nsdi25_slides-wan-gerry.pdf',
             video: 'https://www.youtube.com/watch?v=k5y62PEV-S8'
         }
