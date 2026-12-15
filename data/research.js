@@ -30,8 +30,8 @@ const researchData = [
                 title: 'Compound Model/Agent Networks',
                 featuredPublications: [
                     { id: 'flowwise', label: "[SoCC'26] FlowWise" },
-                    { id: 'safecoop', label: "[Preprint'25] SafeCoop" },
-                    { id: 'allotrope', label: "[Preprint'26] Allotrope" }
+                    { id: 'allotrope', label: "[Preprint'26] Allotrope" },
+                    { id: 'safecoop', label: "[Preprint'25] SafeCoop" }
                 ]
             }
         ]
