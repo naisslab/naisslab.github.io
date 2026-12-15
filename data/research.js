@@ -12,6 +12,7 @@ const researchData = [
                     { id: 'netdiffusion', label: "[SIGMETRICS'24] NetDiffusion" },
                     { id: 'netssm', label: "[CoNEXT'26] NetSSM" },
                     { id: 'generative-active-adaptation', label: "[CoNEXT'26] Generative Active Adaptation" },
+                    { id: 'deepcap', label: "[SIGCOMM'26 Poster] DeePCAP" },
                     { id: 'tracecodec', label: "[Preprint'26] TraceCodec" },
                     { id: 'tabquerybench', label: "[Preprint'26] TabQueryBench" }
                 ]
@@ -94,7 +95,7 @@ const researchData = [
                 featuredPublications: [
                     { id: 'hillinfer', label: "[Preprint'26] HillInfer" },
                     { id: 'pacc', label: "[Preprint'26] PACC" },
-                    { label: "[Open Source] InferSSD", url: 'https://github.com/wici-ai/inferssd' }
+                    { label: "[Open Source] InferSSD", url: 'https://github.com/wici-ai/inferssd', adoption: 'Industry Adoption' }
                 ]
             }
         ]
