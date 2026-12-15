@@ -28,7 +28,7 @@
     <link rel="preload" href="assets/fonts/ibm-plex-serif-semibold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/ibm-plex-serif-regular.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/ibm-plex-mono-regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/site.css?v=266943095365">
+    <link rel="stylesheet" href="assets/site.css?v=b024652f9395">
 </head>
 
 <body>
@@ -284,9 +284,9 @@
         </div>
     </footer>
 
-    <script src="data/research.js?v=f4629ae02295"></script>
+    <script src="data/research.js?v=c7f9f0dc6ac5"></script>
     <script src="data/people.js?v=ea2bbc7a1919"></script>
-    <script src="data/publication.js?v=47de60d7c327"></script>
+    <script src="data/publication.js?v=cc1cdafbb39e"></script>
     <script src="assets/site.js?v=977bf25c1c2a" defer></script>
     <script src="assets/hero.js?v=33a8f5ee59ef" defer></script>
     <script src="data/news.js?v=5ac8d04be5e5"></script>
@@ -331,8 +331,9 @@
                 const cite = venue ? `<span class="cite">${escapeHtml(venue)}</span>` : '';
                 // Projects such as open-source tools link straight to their own URL.
                 if (!featured.id && featured.url) {
+                    const adoption = featured.adoption ? ` <span class="publication-adoption">${escapeHtml(featured.adoption)}</span>` : '';
                     return `<li>${cite}<a href="${escapeHtml(featured.url)}" target="_blank" rel="noopener noreferrer"
-                    class="publication-link">${escapeHtml(name)}</a></li>`;
+                    class="publication-link">${escapeHtml(name)}</a>${adoption}</li>`;
                 }
                 const publication = publicationsData.find(pub => pub.id === featured.id);
                 if (!publication) return '';
@@ -342,8 +343,9 @@
                     ? 'target="_blank" rel="noopener noreferrer"'
                     : `data-publication-id="${escapeHtml(publication.id)}"`;
                 const award = publication.award ? ` <span class="publication-award">${escapeHtml(publication.award)}</span>` : '';
+                const adoption = publication.adoption ? ` <span class="publication-adoption">${escapeHtml(publication.adoption)}</span>` : '';
                 return `<li>${cite}<a href="${escapeHtml(url)}" ${linkAttributes}
-                    class="publication-link" title="${escapeHtml(publication.title)}">${escapeHtml(name)}</a>${award}</li>`;
+                    class="publication-link" title="${escapeHtml(publication.title)}">${escapeHtml(name)}</a>${award}${adoption}</li>`;
             }
 
             function renderResearch() {
@@ -502,6 +504,7 @@
                         </div>
                         <div class="publication-body">
                             ${pub.award ? `<p class="publication-award">${pub.award}</p>` : ''}
+                            ${pub.adoption ? `<p class="publication-adoption">${pub.adoption}</p>` : ''}
                             <h4 class="publication-title">${pub.title}</h4>
                             <p class="publication-authors">${renderPublicationAuthors(pub.authors)}</p>
                             <p class="publication-venue">${pub.venue}${links.join('')}</p>
