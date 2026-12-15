@@ -94,7 +94,7 @@ const researchData = [
                 ]
             },
             {
-                title: 'AI for Well-being',
+                title: 'Intelligent Systems for Well-being',
                 featuredPublications: [
                     { id: 'pulsemind', label: "[AAAI'26] PulseMind" },
                     { id: 'on-device-evidence', label: "[UbiComp'26] On-Device Evidence Gathering" },
