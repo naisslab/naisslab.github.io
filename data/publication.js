@@ -52,6 +52,7 @@ const publicationsData = [
         title: 'TabQueryBench: A Query-Centric Benchmark for Synthetic Tabular Data',
         authors: 'Jialin Zhang, Fenghao Dong, Yajie Zhou, Vyas Sekar, Shinan Liu',
         venue: 'In Submission',
+        adoption: 'Industry Adoption',
         links: {
             pdf: 'https://arxiv.org/pdf/2607.03926',
             code: 'https://github.com/TabQueryBench/TabQueryBench',
@@ -230,7 +231,11 @@ const publicationsData = [
         title: 'Towards On-Device Evidence Gathering for Intimate Partner Infiltration: A Feasibility Study for Joint Identity–Action Detection',
         authors: 'Weisi Yang, Shinan Liu, Feng Xiao, Nick Feamster, Stephen Xia',
         venue: 'ACM IMWUT/UbiComp 2026',
-        links: { pdf: 'https://dl.acm.org/doi/pdf/10.1145/3831660' }
+        award: 'Best Video Teaser Award',
+        links: {
+            pdf: 'https://dl.acm.org/doi/pdf/10.1145/3831660',
+            award: 'https://www.ubicomp.org/ubicomp-iswc-2026/awards-all/'
+        }
     },
     {
         year: 2026,
@@ -381,11 +386,13 @@ const publicationsData = [
         title: 'NetDiffusion: Network Data Augmentation Through Protocol-Constrained Traffic Generation',
         authors: 'Xi Jiang, Shinan Liu, Aaron Gember-Jacobson, Arjun Nitin Bhagoji, Paul Schmitt, Francesco Bronzino, Nick Feamster',
         venue: 'ACM SIGMETRICS 2024',
+        adoption: 'Industry Adoption',
         links: {
             pdf: 'https://dl.acm.org/doi/pdf/10.1145/3639037',
             website: 'https://netml.io/blog/2024/netdiffusion/',
             code: 'https://github.com/noise-lab/NetDiffusion_Generator',
-            media: 'https://cs.uchicago.edu/news/university-of-chicago-researchers-revolutionize-network-traffic-generation-with-ai-breakthrough/'
+            media: 'https://cs.uchicago.edu/news/university-of-chicago-researchers-revolutionize-network-traffic-generation-with-ai-breakthrough/',
+            adoption: 'https://patents.justia.com/patent/20260089070'
         }
     },
     {
@@ -396,9 +403,11 @@ const publicationsData = [
         title: 'LEAF: Navigating Concept Drift in Cellular Networks',
         authors: 'Shinan Liu, Francesco Bronzino, Paul Schmitt, Arjun Nitin Bhagoji, Nick Feamster, Hector Garcia Crespo, Timothy Coyle, Brian Ward',
         venue: 'ACM CoNEXT 2023',
+        adoption: 'Industry Adoption',
         links: {
             pdf: 'https://dl.acm.org/doi/pdf/10.1145/3609422',
-            data: 'https://forms.gle/g5pbB5qRHeBsEmZJ6'
+            data: 'https://forms.gle/g5pbB5qRHeBsEmZJ6',
+            adoption: 'https://arxiv.org/abs/2109.03011'
         }
     },
     {
@@ -432,13 +441,15 @@ const publicationsData = [
         title: 'Stars Can Tell: A Robust Method to Defend Against GPS Spoofing Attacks using Off-the-shelf Chipset',
         authors: 'Shinan Liu*, Xiang Cheng*, Hanchao Yang, Yuanchao Shu, Xiaoran Weng, Ping Guo, Kexiong Curtis Zeng, Gang Wang, Yaling Yang',
         venue: 'USENIX Security 2021',
+        adoption: 'Industry Adoption',
         links: {
             pdf: 'https://www.usenix.org/system/files/sec21-liu-shinan.pdf',
             website: 'https://sites.google.com/uchicago.edu/starscantell',
             code: 'https://drive.google.com/file/d/1RhmQq9n_O9Hz-jSJGpsEcN_ix-6T7ycJ/view?usp=sharing',
             slides: 'https://www.usenix.org/system/files/sec21_slides_liu-shinan.pdf',
             video: 'https://www.youtube.com/watch?v=FIhlBOD01pk',
-            data: 'https://drive.google.com/drive/folders/1LlvrtDNnt_MIO7oNHhA9LEjyiPK8U2oT?usp=sharing'
+            data: 'https://drive.google.com/drive/folders/1LlvrtDNnt_MIO7oNHhA9LEjyiPK8U2oT?usp=sharing',
+            adoption: 'https://filebox.ece.vt.edu/~kexiong6/press.html'
         }
     },
     {
@@ -562,10 +573,15 @@ const publicationsData = [
         year: 2026,
         type: 'Poster',
         area: ['ml-for-systems'],
+        id: 'deepcap',
         title: 'Poster: DeePCAP: Enabling High-Fidelity and Cost-Efficient Archival Packet Trace Storage',
         authors: 'Fenghao Dong, Yucheng Yin, Yajie Zhou, Peilin Xin, Shinan Liu, Vyas Sekar',
         venue: 'ACM SIGCOMM 2026',
-        links: { pdf: 'https://dl.acm.org/doi/abs/10.1145/3789240.3830304' }
+        award: 'SRC Champion',
+        links: {
+            pdf: 'https://dl.acm.org/doi/abs/10.1145/3789240.3830304',
+            award: 'https://conferences.sigcomm.org/sigcomm/2026/src/'
+        }
     },
     {
         year: 2019,
