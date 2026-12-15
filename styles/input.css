@@ -1243,6 +1243,11 @@ select {
     vertical-align: 1px;
 }
 
+.research-subtopic .publication-adoption {
+    margin: 0 0 0 0.4rem;
+    vertical-align: 1px;
+}
+
 /* Phones: paper lists start folded under each direction. */
 .research-toggle {
     display: inline-flex;
@@ -1805,6 +1810,19 @@ select {
     border-radius: 999px;
     background: #fbf1e1;
     color: var(--gold-text);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.publication-adoption {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-bottom: 0.4rem;
+    padding: 0.1rem 0.55rem;
+    border-radius: 999px;
+    background: var(--green-tint);
+    color: var(--green);
     font-size: 0.75rem;
     font-weight: 600;
 }
