@@ -81,15 +81,24 @@ const researchData = [
             {
                 title: 'Augmentation and Management of Internet of Things',
                 featuredPublications: [
-                    { id: 'iot-data-minimization', label: "[VLDB'26] IoT Data Minimization" }
+                    { id: 'iot-data-minimization', label: "[VLDB'26] IoT Data Minimization" },
+                    { id: 'wifinger', label: "[NDSS'26] WiFinger" }
                 ]
             },
             {
-                title: 'Activity Recognition and Sensing for Human Well-being',
+                title: 'Activity Recognition and Sensing',
                 featuredPublications: [
+                    { id: 'dimo-vad', label: "[AAAI'27] DiMo-VAD" },
                     { id: 'routerweave', label: "[Preprint'26] RouterWeave" },
-                    { id: 'on-device-evidence', label: "[UbiComp'26] On-Device Evidence Gathering" },
                     { id: 'amir', label: "[UbiComp'23] AMIR" }
+                ]
+            },
+            {
+                title: 'AI for Well-being',
+                featuredPublications: [
+                    { id: 'pulsemind', label: "[AAAI'26] PulseMind" },
+                    { id: 'on-device-evidence', label: "[UbiComp'26] On-Device Evidence Gathering" },
+                    { id: 'digital-phenotyping', label: "[JMIR'26] Digital Phenotyping" }
                 ]
             },
             {
