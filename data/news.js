@@ -2,6 +2,12 @@
 const newsData = [
     {
         date: 'Dec 2026',
+        title: 'Our CoNEXT 2026 paper NetSSM wins the Community Award!',
+        content: 'Congratulations to the authors of "NetSSM: Multi-Flow and State-Aware Network Trace Generation using State Space Models"!',
+        url: 'https://doi.org/10.1145/3786289'
+    },
+    {
+        date: 'Dec 2026',
         title: 'Dr. Liu is invited to join the ACM SIGCOMM 2027 program committee.',
         content: 'Please consider submitting your papers to SIGCOMM 2027!',
         url: ''
