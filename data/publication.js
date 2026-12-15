@@ -326,6 +326,7 @@ const publicationsData = [
         year: 2026,
         type: 'Journal',
         area: ['ml-for-systems', 'cps'],
+        id: 'digital-phenotyping',
         title: 'Digital Phenotyping via Passive Network Traffic Monitoring: Prospective Observational Study in University Students',
         authors: 'Rameen Mahmood, Donghan Hu, Annabelle David, Zachary Beattie, Jeffrey Kaye, Nabil Alshurafa, Lou Haux, Josiah Hester, Andrew Kiselica, Shinan Liu, Chenxi Qiu, Chao-Yi Wu, Danny Yuxing Huang',
         venue: 'JMIR Formative Research 2026',
