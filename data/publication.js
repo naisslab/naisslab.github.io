@@ -577,7 +577,7 @@ const publicationsData = [
         title: 'Poster: DeePCAP: Enabling High-Fidelity and Cost-Efficient Archival Packet Trace Storage',
         authors: 'Fenghao Dong, Yucheng Yin, Yajie Zhou, Peilin Xin, Shinan Liu, Vyas Sekar',
         venue: 'ACM SIGCOMM 2026',
-        award: 'SRC Champion',
+        award: 'SRC 1st Place',
         links: {
             pdf: 'https://dl.acm.org/doi/abs/10.1145/3789240.3830304',
             award: 'https://conferences.sigcomm.org/sigcomm/2026/src/'
