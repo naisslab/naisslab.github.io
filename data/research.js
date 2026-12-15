@@ -14,6 +14,7 @@ const researchData = [
                     { id: 'generative-active-adaptation', label: "[CoNEXT'26] Generative Active Adaptation" },
                     { id: 'deepcap', label: "[SIGCOMM'26 Poster] DeePCAP" },
                     { id: 'tracecodec', label: "[Preprint'26] TraceCodec" },
+                    { id: 'synthetic-network-data-augmentation', label: "[Preprint'26] Systemization" },
                     { id: 'tabquerybench', label: "[Preprint'26] TabQueryBench" }
                 ]
             },
@@ -29,7 +30,8 @@ const researchData = [
                 title: 'Compound Model/Agent Networks',
                 featuredPublications: [
                     { id: 'flowwise', label: "[SoCC'26] FlowWise" },
-                    { id: 'safecoop', label: "[Preprint'25] SafeCoop" }
+                    { id: 'safecoop', label: "[Preprint'25] SafeCoop" },
+                    { id: 'allotrope', label: "[Preprint'26] Allotrope" }
                 ]
             }
         ]
