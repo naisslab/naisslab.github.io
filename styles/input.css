@@ -1821,8 +1821,8 @@ select {
     margin-bottom: 0.4rem;
     padding: 0.1rem 0.55rem;
     border-radius: 999px;
-    background: var(--green-tint);
-    color: var(--green);
+    background: #e4ebf5;
+    color: #2c4f7c;
     font-size: 0.75rem;
     font-weight: 600;
 }
