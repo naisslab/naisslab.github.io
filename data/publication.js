@@ -266,9 +266,11 @@ const publicationsData = [
         title: 'NetSSM: Multi-Flow State-Aware Network Trace Generation using State-Space Models',
         authors: 'Andrew Chu, Xi Jiang, Shinan Liu, Arjun Bhagoji, Francesco Bronzino, Paul Schmitt, Nick Feamster',
         venue: 'ACM CoNEXT 2026',
+        award: 'Community Award',
         links: {
             pdf: 'https://dl.acm.org/doi/pdf/10.1145/3786289',
-            code: 'https://github.com/noise-lab/netssm'
+            code: 'https://github.com/noise-lab/netssm',
+            award: 'https://www.acm.org/conferences/best-paper-awards'
         }
     },
     {
