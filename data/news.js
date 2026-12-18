@@ -8,8 +8,8 @@ const newsData = [
     },
     {
         date: 'Dec 2026',
-        title: 'Dr. Liu is invited to join the ACM SIGCOMM 2027 program committee.',
-        content: 'Please consider submitting your papers to SIGCOMM 2027!',
+        title: 'Dr. Liu serves on the technical program committees for both the ACM SIGCOMM 2027 main conference and its Posters & Demos track.',
+        content: 'Please consider submitting your papers, posters, and demos to SIGCOMM 2027!',
         url: ''
     },
     {
