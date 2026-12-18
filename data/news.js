@@ -8,7 +8,7 @@ const newsData = [
     },
     {
         date: 'Dec 2026',
-        title: 'Dr. Liu serves on the technical program committees for both the ACM SIGCOMM 2027 main conference and its Posters & Demos track.',
+        title: 'Prof. Liu serves on the technical program committees for both the ACM SIGCOMM 2027 main conference and its Posters & Demos track.',
         content: 'Please consider submitting your papers, posters, and demos to SIGCOMM 2027!',
         url: ''
     },
@@ -21,12 +21,12 @@ const newsData = [
     {
         date: 'Nov 2026',
         title: '"Towards an Internet of Agents with Self-evolving and Trustworthy Collaboration" receives NSFC/RGC Joint Research Scheme funding!',
-        content: 'The project received HK$1,163,136 in RGC funding for four years under the 2026/27 exercise. Led by Prof. Edith Cheuk-han Ngai (HKU) and Prof. Xingwei Wang (Northeastern University), the project includes Dr. Shinan Liu as Co-I.',
+        content: 'The project received HK$1,163,136 in RGC funding for four years under the 2026/27 exercise. Led by Prof. Edith Cheuk-han Ngai (HKU) and Prof. Xingwei Wang (Northeastern University), the project includes Prof. Shinan Liu as Co-I.',
         url: 'https://www.ugc.edu.hk/eng/rgc/funding_opport/nsfc/funded_research/list_award_e2026.html'
     },
     {
         date: 'Oct 2026',
-        title: 'Dr. Liu joins the ACM CCS 2027, ACM IMC 2027, and ACM CoNEXT 2027 program committees.',
+        title: 'Prof. Liu joins the ACM CCS 2027, ACM IMC 2027, and ACM CoNEXT 2027 program committees.',
         content: 'Please consider submitting your papers to these conferences!',
         url: ''
     },
@@ -68,19 +68,19 @@ const newsData = [
     },
     {
         date: 'Jun 2026',
-        title: 'Dr. Liu is invited to serve on the USENIX Security 2027 program committee.',
+        title: 'Prof. Liu is invited to serve on the USENIX Security 2027 program committee.',
         content: 'This service role supports the broader systems security and privacy research community.',
         url: ''
     },
     {
         date: 'Jun 2026',
         title: 'A Smart Traffic Fund project on recognising road works and temporary traffic arrangements has been approved.',
-        content: 'Dr. Liu serves as Co-I on the project.',
+        content: 'Prof. Liu serves as Co-I on the project.',
         url: ''
     },
     {
         date: 'Jun 2026',
-        title: 'Dr. Liu is awarded RMB 500,000 in GPU Research Compute from Miracle Plus.',
+        title: 'Prof. Liu is awarded RMB 500,000 in GPU Research Compute from Miracle Plus.',
         content: 'This support, awarded with a 1.5% acceptance rate, will provide GPU compute for multiple research projects across NAISS Lab.',
         url: ''
     },
@@ -92,25 +92,25 @@ const newsData = [
     },
     {
         date: 'Apr 2026',
-        title: 'Dr. Liu serves on the PETS 2027 program committee, the FMSys Workshop 2026 program committee, and the 2026 ML and Systems Rising Stars selection committee.',
+        title: 'Prof. Liu serves on the PETS 2027 program committee, the FMSys Workshop 2026 program committee, and the 2026 ML and Systems Rising Stars selection committee.',
         content: 'These service roles support the broader privacy, systems, and machine learning research communities.',
         url: ''
     },
     { 
         date: 'Feb 2026', 
-        title: 'Dr. Liu has been awarded as a PI for the Faculty Interdisciplinary Fund (HKD 400,000).', 
+        title: 'Prof. Liu has been awarded as a PI for the Faculty Interdisciplinary Fund (HKD 400,000).',
         content: 'This support will help advance interdisciplinary research initiatives at NAISS Lab. Thanks to the Faculty and department for this generous support!',
         url: '' 
     },
     { 
         date: 'Jan 2026', 
-        title: 'Dr. Liu is invited to give a talk at the Harvard AI and Robotics Seminar!', 
+        title: 'Prof. Liu is invited to give a talk at the Harvard AI and Robotics Seminar!',
         content: 'Excited to share on "The Promise of Generative Synthetic Data for Networked Intelligent Systems", which highlights our latest works on generative AI for networking and systems.',
         url: 'https://wang.hms.harvard.edu/news/professor-shinan-liu-seminar/' 
     },
     { 
         date: 'Jan 2026', 
-        title: 'Dr. Liu serves as a TPC member for SIGCOMM, CCS, IMC, and PETS 2026.', 
+        title: 'Prof. Liu serves as a TPC member for SIGCOMM, CCS, IMC, and PETS 2026.',
         content: 'Please consider submitting your papers to these venues!',
         url: '' 
     },
@@ -140,7 +140,7 @@ const newsData = [
     },
     { 
         date: 'Aug 2025', 
-        title: 'Dr. Liu officially onboards the Department of DASE at HKU!', 
+        title: 'Prof. Liu officially onboards the Department of DASE at HKU!',
         content: 'NAISS Lab officially kicks off, we are thrilled to welcome everyone on board.',
         url: 'https://www.dase.hku.hk/people/s-n-liu' 
     },
@@ -152,7 +152,7 @@ const newsData = [
     },
     { 
         date: 'May 2025', 
-        title: 'Dr. Liu named 2025 ML and Systems Rising Star.', 
+        title: 'Prof. Liu named 2025 ML and Systems Rising Star.',
         content: 'Congratulations to our director for this prestigious recognition.',
         url: 'https://mlcommons.org/2025/06/2025-mlc-rising-stars/' 
     }
