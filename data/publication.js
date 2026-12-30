@@ -118,6 +118,16 @@ const publicationsData = [
         year: 2026,
         type: 'Preprint',
         area: ['ml-for-systems', 'security'],
+        id: 'sguard',
+        title: 'SGuard: A Semantic Firewall for LLM Agents at the Network Gateway',
+        authors: 'Cheng Li, Peichun Hua, Yibo Huang, Shihan Lin, Shinan Liu, Yunming Xiao',
+        venue: 'In Submission',
+        links: { pdf: 'https://arxiv.org/pdf/2612.42606' }
+    },
+    {
+        year: 2026,
+        type: 'Preprint',
+        area: ['ml-for-systems', 'security'],
         id: 'spliceleak',
         title: 'Agent-Assisted Side-Channel Attacks on Non-Prefix KV Cache in RAG',
         authors: 'He Sun, Shinan Liu, Siyuan Ma, Junhao Li, Mingjun Xiao, Wenhao Jiang',
