@@ -1639,6 +1639,15 @@ article h3 {
     }
 }
 
+.sprite.Doris,.sprite.Ziwen {
+    background-position: center;
+    background-size: contain;
+}
+
+.sprite.Doris {
+    background-size: 96%;
+}
+
 .letter .sign em[lang="en"] {
     font: 700 6.45833cqw/1.08 "Bradley Hand","Segoe Print",var(--hand);
     margin-left: 1.04167cqw;
@@ -2274,6 +2283,14 @@ article h3 {
 
 .Team4 {
     background-image: url("images/team4.webp");
+}
+
+.Doris {
+    background-image: url("images/doris.webp");
+}
+
+.Ziwen {
+    background-image: url("images/ziwen.webp");
 }
 
 .Twilight {
